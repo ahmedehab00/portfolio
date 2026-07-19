@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#021431"/>
+  <g fill="#22d3ee" font-family="Arial, Helvetica, sans-serif" font-size="28">
+    <text x="40" y="80">Redan Groups</text>
+    <text x="40" y="120" font-size="18" fill="#a5f3fc">Contracting Company in Gulf</text>
+  </g>
+  <rect x="40" y="160" width="240" height="120" rx="12" fill="#0f172a" stroke="#38bdf8"/>
+  <rect x="320" y="170" width="420" height="110" rx="12" fill="#0f172a" stroke="#38bdf8"/>
+  <path d="M100 320 H520" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="675" cy="310" r="45" fill="#0f172a" stroke="#38bdf8" stroke-width="9"/>
+</svg>

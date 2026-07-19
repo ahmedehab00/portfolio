@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0a1323"/>
+  <g fill="#f59e0b" font-family="Arial, Helvetica, sans-serif" font-size="28">
+    <text x="40" y="80">Walaa Plus</text>
+    <text x="40" y="120" font-size="18" fill="#fde68a">Smart Loyalty SaaS</text>
+  </g>
+  <rect x="40" y="180" width="280" height="130" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+  <rect x="350" y="180" width="380" height="130" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+  <path d="M120 340 H280" stroke="#fbbf24" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="680" cy="330" r="40" fill="#0f172a" stroke="#fbbf24" stroke-width="8"/>
+</svg>

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "magic-villa",
+    "titleEn": "Magic Villa Web API",
+    "titleAr": "ماجيك فيلا",
+    "descriptionEn": "A sample property management API for Magic Villa.",
+    "descriptionAr": "مثال على API لإدارة العقارات",
+    "image": "assets/images/project1.svg",
+    "link": "https://example.com/magic-villa"
+  },
+  {
+    "id": 2,
+    "name": "portfolio-site",
+    "titleEn": "Personal Portfolio",
+    "titleAr": "موقع شخصي",
+    "descriptionEn": "This portfolio showcases projects and contact info.",
+    "descriptionAr": "موقع لعرض المشاريع والمعلومات الشخصية",
+    "image": "assets/images/project2.svg",
+    "link": "https://example.com/portfolio"
+  },
+  {
+    "id": 3,
+    "name": "redan-groups",
+    "titleEn": "Redan Groups",
+    "titleAr": "ريدان جروبس",
+    "descriptionEn": "A modern digital platform for a leading contracting and safety systems company in the Gulf region.",
+    "descriptionAr": "منصة رقمية حديثة لشركة مقاولات وأنظمة سلامة رائدة في دول الخليج.",
+    "image": "assets/images/project3.svg",
+    "link": "https://redan-groups.com/"
+  },
+  {
+    "id": 4,
+    "name": "agency-90",
+    "titleEn": "Agency 90",
+    "titleAr": "Agency 90",
+    "descriptionEn": "A responsive digital solutions hub website for Agency 90, built with React, Vite and Tailwind CSS.",
+    "descriptionAr": "موقع وكالة رقمية متعددة اللغات لـ Agency 90، مصمم بأحدث التقنيات وبواجهة سينمائية.",
+    "image": "assets/images/project4.svg",
+    "link": "https://agency-90.com/"
+  },
+  {
+    "id": 5,
+    "name": "krok-plus",
+    "titleEn": "Dr. KROK-PLUS",
+    "titleAr": "Dr. KROK-PLUS",
+    "descriptionEn": "A medical education and exam preparation platform for Ukrainian medical students, with exam simulation, analytics and personalization.",
+    "descriptionAr": "منصة تعليم طبي للتحضير لامتحانات الترخيص، مع محاكاة اختبارات وتحليلات وتخصيص دراسي.",
+    "image": "assets/images/project5.svg",
+    "link": "https://krokplus.com/"
+  },
+  {
+    "id": 6,
+    "name": "walaa-plus",
+    "titleEn": "Walaa Plus",
+    "titleAr": "Walaa Plus",
+    "descriptionEn": "A smart customer loyalty SaaS platform with multi-tenant architecture, role-based access, subscriptions and analytics.",
+    "descriptionAr": "منصة ولاء ذكية للأعمال مع تعدد المستأجرين، وصول حسب الأدوار، اشتراكات وتحليلات.",
+    "image": "assets/images/project6.svg",
+    "link": "https://walaa-plus.com/"
+  }
+]

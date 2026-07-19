@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Ehab — Backend .NET Developer Portfolio</title>
+    <meta name="description" content="Ahmed Ehab — Backend .NET Developer specializing in C#, ASP.NET Core, Entity Framework, and scalable API design.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#hero" class="navbar-logo"><span class="gradient-text">Ahmed</span> Ehab</a>
+            <div class="navbar-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="navbar-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Available for work
+                </div>
+                <h1 class="hero-name">Hi, I'm <span class="gradient-text">Ahmed Ehab</span></h1>
+                <div class="hero-title">
+                    <span id="typed-text" class="typed-text"></span><span class="cursor"></span>
+                </div>
+                <p class="hero-desc">Building scalable and robust backend applications with C# and .NET Core. Passionate about clean architecture, API design, and high-performance systems.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+                    <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <h3 class="gradient-text">3+</h3>
+                        <p>Projects Built</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3 class="gradient-text">10+</h3>
+                        <p>Technologies</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3 class="gradient-text">2026</h3>
+                        <p>Graduating</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-orb hero-orb-1"></div>
+                <div class="hero-orb hero-orb-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <span class="section-label">About Me</span>
+            <h2 class="section-title">Passionate about building <span class="gradient-text">backend systems</span></h2>
+
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <div class="about-image-card glass-card">
+                        <div class="about-avatar">
+                            <div class="code-bg" id="code-bg">using Microsoft.AspNetCore.Mvc;
+namespace Portfolio.Controllers {
+  [ApiController]
+  [Route("api/[controller]")]
+  public class ProjectController {
+    private readonly AppDbContext _ctx;
+    [HttpGet]
+    public async Task&lt;IActionResult&gt;
+      GetAll() {
+      var projects = await _ctx
+        .Projects.ToListAsync();
+      return Ok(projects);
+    }
+  }
+}</div>
+                            <span class="avatar-icon">👨‍💻</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>Ahmed Ehab Ahmed</h3>
+                    <p>Aspiring Junior Backend .NET Developer with a strong foundation in C#, ASP.NET Core, and Entity Framework. Passionate about designing and developing efficient, scalable backend systems and APIs while continuously enhancing problem-solving skills.</p>
+                    <p>Experienced in freelance projects, delivering real-world backend solutions, handling client requirements, and ensuring high-quality, maintainable code. Seeking to join a dynamic development team where I can contribute, learn, and grow.</p>
+
+                    <div class="about-info-grid">
+                        <div class="about-info-item">
+                            <div class="label"><i class="fas fa-map-marker-alt"></i> Location</div>
+                            <div class="value">Cairo, Egypt</div>
+                        </div>
+                        <div class="about-info-item">
+                            <div class="label"><i class="fas fa-envelope"></i> Email</div>
+                            <div class="value" style="font-size:0.82rem;">ahmedehabahmed31@gmail.com</div>
+                        </div>
+                        <div class="about-info-item">
+                            <div class="label"><i class="fas fa-graduation-cap"></i> Education</div>
+                            <div class="value">CS — Mansoura Univ.</div>
+                        </div>
+                        <div class="about-info-item">
+                            <div class="label"><i class="fas fa-code"></i> Focus</div>
+                            <div class="value">Backend .NET</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <span class="section-label">My Skills</span>
+            <h2 class="section-title">Technologies I <span class="gradient-text">work with</span></h2>
+            <p class="section-subtitle">A comprehensive toolkit spanning backend development, databases, architecture patterns, and modern development tools.</p>
+
+            <div class="skills-grid">
+                <!-- Backend -->
+                <div class="skill-category glass-card" data-animate>
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-server"></i></div>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">C#</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="90"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">ASP.NET Core</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="88"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Entity Framework</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">LINQ</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Web API</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="88"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">SignalR</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="70"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="skill-category glass-card" data-animate>
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">HTML5</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">CSS3</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="80"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">JavaScript</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="75"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Bootstrap</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="80"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category glass-card" data-animate>
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-database"></i></div>
+                        <h3>Database</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">SQL</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">MS SQL Server</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Architecture -->
+                <div class="skill-category glass-card" data-animate>
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-sitemap"></i></div>
+                        <h3>Architecture & Patterns</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Clean Architecture</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="80"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">N-Tier Architecture</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="82"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Repository Pattern</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Unit of Work</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="80"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">CQRS + MediatR</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="75"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category glass-card" data-animate>
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Tools & Concepts</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">JWT Authentication</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Swagger / OpenAPI</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">RESTful APIs</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="90"></div></div></div>
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">Git & GitHub</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="85"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="skill-category glass-card" data-animate>
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-award"></i></div>
+                        <h3>Certifications</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item"><div class="skill-item-left"><div class="skill-dot"></div><span class="skill-name">DEPI — Full Stack .NET</span></div><div class="skill-bar-wrapper"><div class="skill-bar" data-level="100"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <span class="section-label">My Work</span>
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <p class="section-subtitle">A collection of my recent work and technical projects, from API backends to full-stack applications.</p>
+
+            <div class="projects-grid">
+                <!-- Project 1: ThyroCareX -->
+                <div class="project-card glass-card" data-animate>
+                    <div class="project-card-accent"></div>
+                    <div class="project-card-body">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>ThyroCareX Web API</h3>
+                        <span class="project-badge">Graduation Project</span>
+                        <p>AI-powered medical diagnostic platform using .NET 8 Web API with Clean Architecture and CQRS pattern.</p>
+                        <ul class="project-bullets">
+                            <li>Designed using Clean (Onion) Architecture and CQRS with MediatR</li>
+                            <li>Integrated ML models for thyroid diagnosis from clinical data</li>
+                            <li>Implemented subscription system with Paymob gateway</li>
+                            <li>Built doctor-patient community forum</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span>ASP.NET Core</span>
+                            <span>Clean Architecture</span>
+                            <span>MediatR</span>
+                            <span>Paymob</span>
+                            <span>EF Core</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ahmedehab00" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Magic Villa -->
+                <div class="project-card glass-card" data-animate>
+                    <div class="project-card-accent"></div>
+                    <div class="project-card-body">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Magic-Villa Web API</h3>
+                        <p>Villa rental management system using .NET 8 Web API with advanced booking system and JWT authentication.</p>
+                        <ul class="project-bullets">
+                            <li>Implemented advanced booking system for flexible reservations</li>
+                            <li>Designed CRUD operations for managing villas and data</li>
+                            <li>Secured API using JWT authentication and authorization</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span>ASP.NET Core 8</span>
+                            <span>Web API</span>
+                            <span>SQL Server</span>
+                            <span>AutoMapper</span>
+                            <span>JWT Auth</span>
+                            <span>Repository Pattern</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ahmedehab00/MagicVilla" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: E-Tickets -->
+                <div class="project-card glass-card" data-animate>
+                    <div class="project-card-accent"></div>
+                    <div class="project-card-body">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <h3>E-Tickets Web Application</h3>
+                        <p>Full-fledged e-commerce platform for ticket sales with shopping cart, authentication, and order processing.</p>
+                        <ul class="project-bullets">
+                            <li>Implemented shopping cart system for ticket purchases</li>
+                            <li>Integrated user authentication & role management</li>
+                            <li>Developed order processing for transaction handling</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span>MVC Pattern</span>
+                            <span>Bootstrap</span>
+                            <span>jQuery</span>
+                            <span>SQL Server</span>
+                            <span>N-Tier</span>
+                            <span>Generic Repository</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ahmedehab00/ETicket-Application-" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: School Management -->
+                <div class="project-card glass-card" data-animate>
+                    <div class="project-card-accent"></div>
+                    <div class="project-card-body">
+                        <div class="project-icon-wrapper">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h3>School Management System</h3>
+                        <p>Multi-layered backend system for managing school operations with RESTful APIs and Clean Architecture.</p>
+                        <ul class="project-bullets">
+                            <li>Built with Clean Architecture and structured layers</li>
+                            <li>RESTful API endpoints for all school operations</li>
+                            <li>Scalable and maintainable codebase design</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span>ASP.NET Core</span>
+                            <span>Web API</span>
+                            <span>EF Core</span>
+                            <span>SQL Server</span>
+                            <span>Clean Architecture</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ahmedehab00/SchoolProject" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <span class="section-label">Experience</span>
+            <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+
+            <div class="timeline">
+                <div class="timeline-item glass-card" data-animate>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Backend Developer</h3>
+                            <span class="timeline-date">2023 – Present</span>
+                        </div>
+                        <p class="timeline-company">Freelance & Personal Projects</p>
+                        <ul class="timeline-details">
+                            <li>Designed and developed REST APIs using ASP.NET Core with Entity Framework</li>
+                            <li>Optimized SQL Server queries improving application performance by 40%</li>
+                            <li>Implemented authentication and authorization using JWT tokens and .NET Identity</li>
+                            <li>Containerized applications using Docker and deployed to cloud platforms</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-card" data-animate>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>DEPI — Full Stack .NET Program</h3>
+                            <span class="timeline-date">2024 – 2025</span>
+                        </div>
+                        <p class="timeline-company">Digital Egypt Pioneers Initiative</p>
+                        <ul class="timeline-details">
+                            <li>Intensive training in full-stack .NET development</li>
+                            <li>Applied SOLID principles and design patterns in real projects</li>
+                            <li>Participated in code reviews, team discussions, and agile workflows</li>
+                            <li>Built end-to-end projects with ASP.NET Core and SQL Server</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-item glass-card education-item" data-animate>
+                    <div class="timeline-marker education-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3><i class="fas fa-graduation-cap"></i> Computer Science</h3>
+                            <span class="timeline-date">Expected 2026</span>
+                        </div>
+                        <p class="timeline-company">Mansoura University — Faculty of Computer Science</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <span class="section-label">Get In Touch</span>
+            <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+            <p class="section-subtitle">I'm always eager to connect with fellow professionals and potential clients.</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:ahmedehabahmed31@gmail.com">ahmedehabahmed31@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+201014607342">+20 1014607342</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Cairo, Egypt</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/ahmedehab00" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/ahmedehab00" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links" style="justify-content:center;margin-bottom:20px;">
+                <a href="https://www.linkedin.com/in/ahmedehab00" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/ahmedehab00" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <p>&copy; 2025 Ahmed Ehab. Built with <span class="heart">♥</span> and passion for backend development.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

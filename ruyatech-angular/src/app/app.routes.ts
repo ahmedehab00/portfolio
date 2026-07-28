@@ -1,28 +1,19 @@
 import { Routes } from '@angular/router';
-import { AppComponent } from './app.component';
-import { LoginComponent } from './pages/login/login.component';
-import { AdminComponent } from './pages/admin/admin.component';
-import { AdminDashboardComponent } from './pages/admin/admin-dashboard.component';
-import { ProjectFormComponent } from './pages/admin/project-form/project-form.component';
-import { authGuard } from './guards/auth.guard';
-
-// We need a wrapper component for the public home page 
-// to separate it from the root AppComponent (which has the router-outlet)
-// For now, we'll refactor AppComponent to just have a router-outlet, 
-// and move the public project list to a new HomeComponent.
-import { HomeComponent } from './pages/home/home.component';
+import { authGuard } from './core/guards/auth.guard';
+import { HomeComponent } from './features/home/home.component';
+import { LoginComponent } from './features/auth/login/login.component';
+import { AdminComponent } from './features/admin/admin.component';
+import { ProjectDetailComponent } from './features/home/project-detail.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
+  { path: 'project/:id', component: ProjectDetailComponent },
   { path: 'login', component: LoginComponent },
-  { 
-    path: 'admin', 
+  {
+    path: 'Admin',
     component: AdminComponent,
     canActivate: [authGuard],
-    children: [
-      { path: '', component: AdminDashboardComponent },
-      { path: 'projects/new', component: ProjectFormComponent }
-    ]
+    loadChildren: () => import('./features/admin/admin.routes').then(m => m.adminRoutes)
   },
   { path: '**', redirectTo: '' }
 ];

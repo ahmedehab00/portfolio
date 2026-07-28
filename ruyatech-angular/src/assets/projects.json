@@ -58,5 +58,35 @@
     "descriptionAr": "منصة ولاء ذكية للأعمال مع تعدد المستأجرين، وصول حسب الأدوار، اشتراكات وتحليلات.",
     "image": "assets/images/project6.svg",
     "link": "https://walaa-plus.com/"
+  },
+  {
+    "id": 7,
+    "name": "ruyatech-studio",
+    "titleEn": "RuyaTech Studio",
+    "titleAr": "رويا تك ستوديو",
+    "descriptionEn": "A creative agency landing page showcasing digital services, case studies, and a sleek portfolio layout.",
+    "descriptionAr": "صفحة هبوط لوكالة رقمية تعرض الخدمات والدراسة الحالة وتصميم حديث.",
+    "image": "assets/images/project2.svg",
+    "link": "https://ruyatechstudio.com/"
+  },
+  {
+    "id": 8,
+    "name": "taskflow-app",
+    "titleEn": "TaskFlow",
+    "titleAr": "تاسك فلو",
+    "descriptionEn": "A task management web app with Kanban boards, deadlines, and productivity insights.",
+    "descriptionAr": "تطبيق لإدارة المهام مع لوحات كانبان، مواعيد نهائية، وتحليلات الإنتاجية.",
+    "image": "assets/images/project3.svg",
+    "link": "https://taskflow-app.com/"
+  },
+  {
+    "id": 9,
+    "name": "shopcart",
+    "titleEn": "ShopCart",
+    "titleAr": "شوب كارت",
+    "descriptionEn": "A modern e-commerce storefront with product browsing, cart management, and responsive UI.",
+    "descriptionAr": "متجر إلكتروني عصري يعرض المنتجات مع سلة مشتريات وواجهة متجاوبة.",
+    "image": "assets/images/project4.svg",
+    "link": "https://shopcart-demo.com/"
   }
 ]

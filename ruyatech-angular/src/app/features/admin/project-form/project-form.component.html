@@ -1,0 +1,53 @@
+<div class="header-actions">
+  <h2>Add New Project</h2>
+  <a routerLink="/Admin" class="btn btn-outline">Back to Projects</a>
+</div>
+
+<div class="form-container">
+  @if (errorMsg) {
+    <div class="error-msg">{{ errorMsg }}</div>
+  }
+
+  <form [formGroup]="projectForm" (ngSubmit)="onSubmit()">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="name">Project Name (System ID)</label>
+        <input type="text" id="name" formControlName="name" placeholder="e.g. magic-villa">
+      </div>
+      <div class="form-group">
+        <label for="link">Project Link (URL)</label>
+        <input type="url" id="link" formControlName="link" placeholder="https://github.com/...">
+      </div>
+
+      <div class="form-group">
+        <label for="TitleEn">Title (English)</label>
+        <input type="text" id="TitleEn" formControlName="TitleEn" placeholder="e.g. Magic Villa Web API">
+      </div>
+      <div class="form-group">
+        <label for="TitleAr">Title (Arabic)</label>
+        <input type="text" id="TitleAr" formControlName="TitleAr" placeholder="e.g. ماجيك فيلا">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="descriptionEn">Description (English)</label>
+        <textarea id="descriptionEn" formControlName="descriptionEn" rows="3"></textarea>
+      </div>
+      <div class="form-group full-width">
+        <label for="descriptionAr">Description (Arabic)</label>
+        <textarea id="descriptionAr" formControlName="descriptionAr" rows="3"></textarea>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="image">Project Image</label>
+        <input type="file" id="image" (change)="onFileSelected($event)" accept="image/*" class="file-input">
+        <small class="hint">Upload a screenshot of the project.</small>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary" [disabled]="projectForm.invalid || isSaving">
+        {{ isSaving ? 'Saving...' : 'Save Project' }}
+      </button>
+    </div>
+  </form>
+</div>

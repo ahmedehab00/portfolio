@@ -2,17 +2,7 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable, of } from 'rxjs';
 import { catchError } from 'rxjs/operators';
-
-export interface Project {
-  id: number;
-  name: string;
-  titleEn: string;
-  titleAr: string;
-  descriptionEn: string;
-  descriptionAr: string;
-  image: string;
-  link: string;
-}
+import { Project } from '../../shared/models/project.model';
 
 @Injectable({
   providedIn: 'root'

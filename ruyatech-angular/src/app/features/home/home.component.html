@@ -1,0 +1,214 @@
+<!-- Navigation Bar -->
+<nav class="navbar" [class.scrolled]="isScrolled">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="text-gradient">Ahmed Ehab</span> Portfolio
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+
+  <div class="hero-content">
+    <span class="badge glass-panel">Building Digital Experiences</span>
+    <h1 class="hero-title">
+      Crafting Modern Web <br />
+      <span class="text-gradient">Applications</span>
+    </h1>
+    <p class="hero-subtitle">
+      Hi, I'm Ahmed Ehab, a passionate software engineer specializing in building premium, responsive, and scalable web solutions using modern technologies.
+    </p>
+    <div class="hero-highlights">
+      <span>Modern UI with Glassmorphism</span>
+      <span>Clean API-driven backend</span>
+      <span>Responsive experience</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-secondary glass-panel">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+  <div class="section-header">
+    <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+    <p class="section-subtitle">Technologies and tools I use to build modern, scalable applications.</p>
+  </div>
+
+  <div class="skills-grid">
+    <article class="skill-card glass-panel">
+      <div class="skill-card-header">
+        <div class="skill-icon-circle">💻</div>
+        <div>
+          <h3>Backend</h3>
+          <p>Core server-side development</p>
+        </div>
+      </div>
+      <div class="skill-tags">
+        <span class="skill-tag">C#</span>
+        <span class="skill-tag">ASP.NET Core</span>
+        <span class="skill-tag">Entity Framework Core</span>
+        <span class="skill-tag">LINQ</span>
+        <span class="skill-tag">ASP.NET MVC</span>
+        <span class="skill-tag">Web API</span>
+      </div>
+    </article>
+    <article class="skill-card glass-panel">
+      <div class="skill-card-header">
+        <div class="skill-icon-circle">🌐</div>
+        <div>
+          <h3>Frontend</h3>
+          <p>Interactive UI development</p>
+        </div>
+      </div>
+      <div class="skill-tags">
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Bootstrap</span>
+      </div>
+    </article>
+    <article class="skill-card glass-panel">
+      <div class="skill-card-header">
+        <div class="skill-icon-circle">🗄️</div>
+        <div>
+          <h3>Databases</h3>
+          <p>Data storage and retrieval</p>
+        </div>
+      </div>
+      <div class="skill-tags">
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">MS SQL Server</span>
+      </div>
+    </article>
+    <article class="skill-card glass-panel">
+      <div class="skill-card-header">
+        <div class="skill-icon-circle">🏗️</div>
+        <div>
+          <h3>Architecture</h3>
+          <p>Solution design patterns</p>
+        </div>
+      </div>
+      <div class="skill-tags">
+        <span class="skill-tag">N-Tier</span>
+        <span class="skill-tag">Clean Architecture</span>
+        <span class="skill-tag">Unit of Work</span>
+        <span class="skill-tag">Repository Pattern</span>
+      </div>
+    </article>
+    <article class="skill-card glass-panel">
+      <div class="skill-card-header">
+        <div class="skill-icon-circle">🧰</div>
+        <div>
+          <h3>Tools & Concepts</h3>
+          <p>APIs, security and docs</p>
+        </div>
+      </div>
+      <div class="skill-tags">
+        <span class="skill-tag">JWT</span>
+        <span class="skill-tag">Swagger</span>
+        <span class="skill-tag">RESTful APIs</span>
+      </div>
+    </article>
+    <article class="skill-card glass-panel">
+      <div class="skill-card-header">
+        <div class="skill-icon-circle">🔧</div>
+        <div>
+          <h3>Version Control</h3>
+          <p>Collaboration & source control</p>
+        </div>
+      </div>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects-section">
+  <div class="section-header">
+    <h2 class="section-title">Selected <span class="text-gradient">Works</span></h2>
+    <p class="section-subtitle">A collection of my recent web development projects.</p>
+  </div>
+
+  @if (loading) {
+    <div class="loading-state">
+      <div class="spinner"></div>
+      <p>Loading projects...</p>
+    </div>
+  } @else {
+    <div class="projects-grid">
+      @for (project of projects; track project.id) {
+        <div class="project-card glass-panel" [routerLink]="['/project', project.id]">
+          <div class="project-img-wrapper">
+            @if (project.image) {
+              <img [src]="getImage(project.image)" [alt]="project.name" loading="lazy">
+            } @else {
+              <div class="placeholder">
+                <i class="icon-image"></i>
+                <span>No Image</span>
+              </div>
+            }
+            <div class="project-overlay">
+              @if (project.link) {
+                <a [href]="project.link" target="_blank" rel="noreferrer" class="view-btn" (click)="$event.stopPropagation()">
+                  View Live <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+              }
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">{{ project.titleEn }}</span>
+            </div>
+            <h3>{{ project.name }}</h3>
+            <p>{{ project.descriptionEn | slice:0:140 }}{{ project.descriptionEn.length > 140 ? '...' : '' }}</p>
+          </div>
+        </div>
+      } @empty {
+        <div class="empty-state glass-panel">
+          <h3>No projects found.</h3>
+          <p>Projects will appear here once added from the admin dashboard.</p>
+        </div>
+      }
+    </div>
+  }
+</section>
+
+<!-- Contact/Footer Section -->
+<footer id="contact" class="footer">
+  <div class="footer-content glass-panel">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2><span class="text-gradient">Ahmed Ehab</span></h2>
+        <p>Turning ideas into premium digital reality.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Connect</h3>
+        <a href="https://github.com/ahmedehab00" target="_blank">GitHub <span class="link-icon">↗</span></a>
+        <a href="https://www.linkedin.com/in/ahmed-ehab-a10e16h20b04" target="_blank">LinkedIn <span class="link-icon">↗</span></a>
+        <a href="mailto:ahmedehabahmed31@gmail.com">Email Me <span class="link-icon">✉</span></a>
+        <a href="https://wa.me/2001014607342?text=" target="_blank" rel="noreferrer">WhatsApp <span class="link-icon">💬</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ currentYear() }} Ahmed Ehab. All rights reserved.</p>
+      <div class="backend-status">
+        <span class="status-dot"></span> API Connected: ruyatech.runasp.net
+      </div>
+    </div>
+  </div>
+</footer>

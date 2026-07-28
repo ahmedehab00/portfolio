@@ -1,0 +1,46 @@
+<section class="project-detail-page">
+  <div class="detail-content glass-panel">
+    <button class="back-btn" (click)="goBack()">&larr; Back to projects</button>
+
+    <ng-container *ngIf="loading">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Loading project details...</p>
+      </div>
+    </ng-container>
+
+    <ng-container *ngIf="!loading && error">
+      <div class="error-state">
+        <h2>Oops!</h2>
+        <p>{{ error }}</p>
+      </div>
+    </ng-container>
+
+    <ng-container *ngIf="!loading && project">
+      <div class="detail-grid">
+        <div class="detail-image">
+          <img [src]="project.image ? apiService.getImageUrl(project.image) : ''" [alt]="project.name" *ngIf="project.image" />
+          <div class="placeholder" *ngIf="!project.image">
+            <span>No Image Available</span>
+          </div>
+        </div>
+
+        <div class="detail-info">
+          <span class="tag">{{ project.titleEn }}</span>
+          <h1>{{ project.name }}</h1>
+          <p class="description">
+            {{ project.descriptionEn ? (showFullDescription ? project.descriptionEn : (project.descriptionEn | slice:0:220) + (project.descriptionEn.length > 220 ? '...' : '')) : '' }}
+          </p>
+          <button class="read-more" *ngIf="project.descriptionEn && project.descriptionEn.length > 220" (click)="toggleDescription()">
+            {{ showFullDescription ? 'Show less' : 'Read more' }}
+          </button>
+
+          <div class="detail-actions">
+            <a *ngIf="project.link" [href]="project.link" target="_blank" rel="noreferrer" class="btn btn-primary">Open Project</a>
+            <button class="btn btn-secondary" (click)="goBack()">Back to list</button>
+          </div>
+        </div>
+      </div>
+    </ng-container>
+  </div>
+</section>

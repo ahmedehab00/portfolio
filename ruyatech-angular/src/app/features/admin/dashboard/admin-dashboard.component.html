@@ -1,0 +1,47 @@
+<div class="header-actions">
+  <h2>Projects</h2>
+  <a routerLink="/Admin/projects/new" class="btn btn-primary">+ Add New Project</a>
+</div>
+
+@if (loading) {
+  <div class="loading">Loading projects...</div>
+} @else {
+  <div class="table-container">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Name</th>
+          <th>Title (EN)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (project of projects; track project.id) {
+          <tr>
+            <td>
+              @if (project.image) {
+                <img [src]="getImage(project.image)" alt="cover" class="thumb">
+              } @else {
+                <span class="no-img">No Img</span>
+              }
+            </td>
+            <td>{{ project.name }}</td>
+            <td>{{ project.titleEn }}</td>
+            <td>
+              <div class="action-btns">
+                <button (click)="deleteProject(project.id)" class="btn-icon btn-delete" [disabled]="isDeleting === project.id">
+                  {{ isDeleting === project.id ? '...' : 'Delete' }}
+                </button>
+              </div>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="4" class="text-center">No projects found.</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+}

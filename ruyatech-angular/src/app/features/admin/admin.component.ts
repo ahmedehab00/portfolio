@@ -1,8 +1,7 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule, Router } from '@angular/router';
-import { ApiService, Project } from '../../services/api.service';
-import { AuthService } from '../../services/auth.service';
+import { AuthService } from '../../core/services/auth.service';
 
 @Component({
   selector: 'app-admin',
@@ -12,18 +11,18 @@ import { AuthService } from '../../services/auth.service';
     <div class="admin-layout">
       <aside class="sidebar">
         <div class="sidebar-header">
-          <h2>RuyaTech Admin</h2>
+          <h2>Ahmed Ehab Admin</h2>
         </div>
         <nav class="sidebar-nav">
-          <a routerLink="/admin" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Dashboard</a>
-          <a routerLink="/admin/projects/new" routerLinkActive="active">Add Project</a>
+          <a routerLink="/Admin" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Dashboard</a>
+          <a routerLink="/Admin/projects/new" routerLinkActive="active">Add Project</a>
           <a href="/" target="_blank">View Portfolio</a>
         </nav>
         <div class="sidebar-footer">
           <button class="btn-logout" (click)="logout()">Logout</button>
         </div>
       </aside>
-      
+
       <main class="main-content">
         <router-outlet></router-outlet>
       </main>

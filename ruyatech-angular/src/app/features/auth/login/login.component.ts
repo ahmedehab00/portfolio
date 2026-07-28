@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ReactiveFormsModule, FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { Router, ActivatedRoute } from '@angular/router';
-import { AuthService } from '../../services/auth.service';
+import { AuthService } from '../../../core/services/auth.service';
 
 @Component({
   selector: 'app-login',
@@ -23,7 +23,7 @@ import { AuthService } from '../../services/auth.service';
             <label for="email">Email</label>
             <input type="email" id="email" formControlName="email" placeholder="admin@example.com">
           </div>
-          
+
           <div class="form-group">
             <label for="password">Password</label>
             <input type="password" id="password" formControlName="password" placeholder="••••••••">
@@ -133,7 +133,7 @@ export class LoginComponent {
       password: ['', Validators.required]
     });
 
-    this.returnUrl = this.route.snapshot.queryParams['returnUrl'] || '/admin';
+    this.returnUrl = this.route.snapshot.queryParams['returnUrl'] || '/Admin';
   }
 
   onSubmit(): void {
